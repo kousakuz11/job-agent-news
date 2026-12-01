@@ -1,0 +1,15 @@
+{
+  "feeds": [
+    {"category": "業界全体", "query": "転職エージェント when:7d"},
+    {"category": "業界全体", "query": "人材紹介 業界 when:7d"},
+    {"category": "業界全体", "query": "\"人材紹介会社\" when:7d"},
+    {"category": "大手各社", "query": "(リクルートエージェント OR doda OR ビズリーチ OR マイナビエージェント OR パソナキャリア OR JACリクルートメント) when:7d"},
+    {"category": "大手各社", "query": "(リクルート OR パーソル OR エン・ジャパン OR ビジョナル OR ジェイエイシー) 人材紹介 when:7d"},
+    {"category": "制度・行政", "query": "(厚生労働省 OR 職業安定法) 人材紹介 when:14d"},
+    {"category": "制度・行政", "query": "紹介手数料 規制 when:14d"},
+    {"category": "市場データ", "query": "(転職求人倍率 OR 有効求人倍率 OR 転職市場 調査) when:7d"},
+    {"category": "プレスリリース", "query": "転職エージェント site:prtimes.jp when:7d"},
+    {"category": "サービス動向", "query": "(ハイクラス転職 OR スカウト型 OR 副業紹介 OR リファラル採用) サービス開始 when:7d"}
+  ],
+  "exclude": ["求人情報", "【求人】", "アルバイト募集"]
+}
