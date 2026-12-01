@@ -47,7 +47,7 @@ def strip_tags(s: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s or "")).strip()
 
 
-def parse_feed(data: bytes, category: str) -> list[dict]:
+def parse_feed(data: bytes, category: str, must: list[str] | None = None) -> list[dict]:
     root = ET.fromstring(data)
     items = []
     for it in root.iter("item"):
@@ -60,6 +60,8 @@ def parse_feed(data: bytes, category: str) -> list[dict]:
             title = title[: -len(" - " + source)]
         d = parse_date(it.findtext("pubDate"))
         if not title or not link or d is None:
+            continue
+        if must and not any(w in title for w in must):
             continue
         items.append({
             "title": title,
@@ -86,7 +88,7 @@ def main() -> int:
     for feed in cfg["feeds"]:
         url = feed.get("url") or google_news_url(feed["query"])
         try:
-            new += parse_feed(fetch(url), feed["category"])
+            new += parse_feed(fetch(url), feed["category"], feed.get("must"))
         except Exception as e:  # keep going if one feed fails
             errors += 1
             print(f"WARN {feed.get('query') or url}: {e}", file=sys.stderr)
