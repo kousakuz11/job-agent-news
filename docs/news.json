@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:25:11+09:00",
+ "updated": "2026-12-07T03:22:16+09:00",
  "items": [
   {
    "title": "社内公募「制度はあっても応募しない」6割超 期待するのは社内スカウト",
@@ -83,6 +83,13 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yMUxsQlR5VGpXTFc0YVZtd28xTElJZ2pPRWVWeFZZT2hpNDlWdmdSdVp6ZURxMm9FZXVleUhQZXZ1TWVCV2lFaThjaGtHcm9aWm9oRA?oc=5",
    "source": "懂球帝",
    "date": "2026-12-06T04:27:22+09:00",
+   "category": "大手各社"
+  },
+  {
+   "title": "中途採用で異業種人材に期待する企業は約65％ dodaが意識調査を発表",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMQ0w5OGtmc0tZTy1tZU1wMmpELXh6UzVtYldPWF9zTjVNeVAtSnFnUXBwbU5TSnozUk9zbVpKYl9Xc0MxcnVv?oc=5",
+   "source": "Dellows News",
+   "date": "2026-12-06T04:15:04+09:00",
    "category": "大手各社"
   },
   {
@@ -1150,13 +1157,6 @@
    "category": "制度・行政"
   },
   {
-   "title": "中途採用で異業種人材に期待する企業は約65％ dodaが意識調査を発表",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMQ0w5OGtmc0tZTy1tZU1wMmpELXh6UzVtYldPWF9zTjVNeVAtSnFnUXBwbU5TSnozUk9zbVpKYl9Xc0MxcnVv?oc=5",
-   "source": "Dellows News",
-   "date": "2026-12-02T02:31:56+09:00",
-   "category": "大手各社"
-  },
-  {
    "title": "BAKUTAN、リクルートグループへの参画について",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12UEQ0Y1I3djZseHU2dEVpQ2w5RVdraEhmYzljM0g2QTdhOTFRNzFTVW5lM1I3bENYZmtQeENOaU96R0xldEdleXo0b0ZybzBONTMzRlcyZU14QzVBVk1zMnR5ZjZndU1PLUhTNEhDUFl6ckwyR0E?oc=5",
    "source": "ニコニコニュース",
@@ -1500,9 +1500,9 @@
    "category": "市場データ"
   },
   {
-   "title": "求人倍率、横ばいの1.19倍 10月、失業率は2.4％",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OdXZDTWFFUXRnX0kwbDdOQmw1T0hmZ3JkNzJJazgwVUV2NEhoTjVoQ0ZKWTBfYVpTbGc5dV9haHZfZTJnUWotRnNxR3hqUFJESWRqLVJGSXhDekRlMlpUdVRGUVlNWDMtYjB6bTdn?oc=5",
-   "source": "au Webポータル",
+   "title": "求人倍率、横ばいの1.19倍　10月、失業率は2.4％",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zYnlteUthN2Y3WUVNNjdRZGttQl9CWUl4cmpRTzVRenVnbGFuaUVDR19tUEV6ekd6YzhUWlNMb2JMMFFpdlhMekZkbW1Lem83WTgwa3RpNzNtNGgxY0pHTVZuMlYwTUVtM29GaERuWdIBdEFVX3lxTE1GZUZuUHBESVdvYjNoVktsbEJTUGxYUUU1bW11QjRSQVVmR1RCaXhRTFotNm1BMTZIZkczWkZ5ejlkUy1ZQjdSbjl6bERaNmszQ3QydGxDZUhNWHZOVGMyZHJEZkVoN0xtekM4ZlRnWHZGazU3?oc=5",
+   "source": "Infoseek",
    "date": "2026-12-01T08:53:44+09:00",
    "category": "市場データ"
   },
@@ -1542,16 +1542,16 @@
    "category": "制度・行政"
   },
   {
-   "title": "１０月有効求人倍率、横ばいの１・１９倍",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjcWQxd21GMFItcTAteTY5UC0tR0ZZLXE3MWk1TGNETTRLb3NIVGdHX0hhVDNERFhoTmIyUDBZeUJTTlNFVnM4TmdyVVRtMVhk?oc=5",
-   "source": "日本海新聞",
+   "title": "10月有効求人倍率、横ばいの1.19倍",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBITHFLZDczM050NjItMFNSVDZua1FTR3NCVEV5blVteFk4cUg5dEZOUFVHYnd3S2paNUN0X3Y3Wm9LcnFDQThmWGR1cl9IbXVidHhOLUM5UExLTjY1dVRDZ2RocHE5QnkySGlkUmcxNNIBdEFVX3lxTFB1Y0VNcktRRmxaNmJtcXpmRlJGYXRyNFFLbHBhaDRqNzZ3eWZzWHItdmZOR28wWGZBUTY5LUlPUUpmQmRCV2VSTmNhMEMwV3BpVTJKS3FfUXpKQUxqYXlHcUNfNTcteVpRZzJkUXItbTdGUDVk?oc=5",
+   "source": "Infoseek",
    "date": "2026-12-01T08:32:57+09:00",
    "category": "市場データ"
   },
   {
-   "title": "10月有効求人倍率、横ばいの1.19倍",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBITHFLZDczM050NjItMFNSVDZua1FTR3NCVEV5blVteFk4cUg5dEZOUFVHYnd3S2paNUN0X3Y3Wm9LcnFDQThmWGR1cl9IbXVidHhOLUM5UExLTjY1dVRDZ2RocHE5QnkySGlkUmcxNNIBdEFVX3lxTFB1Y0VNcktRRmxaNmJtcXpmRlJGYXRyNFFLbHBhaDRqNzZ3eWZzWHItdmZOR28wWGZBUTY5LUlPUUpmQmRCV2VSTmNhMEMwV3BpVTJKS3FfUXpKQUxqYXlHcUNfNTcteVpRZzJkUXItbTdGUDVk?oc=5",
-   "source": "Infoseek",
+   "title": "１０月有効求人倍率、横ばいの１・１９倍",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjcWQxd21GMFItcTAteTY5UC0tR0ZZLXE3MWk1TGNETTRLb3NIVGdHX0hhVDNERFhoTmIyUDBZeUJTTlNFVnM4TmdyVVRtMVhk?oc=5",
+   "source": "日本海新聞",
    "date": "2026-12-01T08:32:57+09:00",
    "category": "市場データ"
   },
