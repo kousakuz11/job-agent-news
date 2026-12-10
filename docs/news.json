@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T03:55:13+09:00",
+ "updated": "2026-12-11T05:18:24+09:00",
  "items": [
+  {
+   "title": "【調査レポート】中途採用に積極的な業種は「運輸・郵便」「医療・福祉」 大企業ほど新卒採用も行う傾向",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oRjdQTjNROUVVS3VYWWdtYi15NlcwdEF6SFQ0cTdhWW5VMXJoYkwzeG55TXpxcU11cHpFM2JzVGJYNlpIMGV1b1N1OEEwdWJMeHlObVRLMDRORmhsWjRidnZTR01DSllyLURRVEFUNUxQZ1U1c0JUNmZWZw?oc=5",
+   "source": "ニコニコニュース",
+   "date": "2026-12-11T04:00:35+09:00",
+   "category": "市場データ"
+  },
   {
    "title": "エンジニアの「キャリアを評価される怖さ」を、独自データで軽減。転職ドラフトが新サービス『転職ドラフト コンパス』を提供開始",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kdFgzdS1YWG4ySm54blM2STUxNk4zdkxteFd5dk85bDRJNXc3cFVubXJsUGxlMDQ4aGR3R3JiM1RIVUVpdHVOc24zazlaVzF3SEV5eVNpdEc3NDBENUtZU3Z6NGhUUmox?oc=5",
@@ -28,13 +35,6 @@
    "source": "ウォーカープラス",
    "date": "2026-12-10T17:59:42+09:00",
    "category": "業界全体"
-  },
-  {
-   "title": "【調査レポート】中途採用に積極的な業種は「運輸・郵便」「医療・福祉」 大企業ほど新卒採用も行う傾向",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTTWQxaE5DT0JXand3U1AzQVNkdzk0VU9BczlWSGF1NEE3VVhZQmJoTGlZMUxFb0x3ekdYY1BqUlBkR2lNZW5jckU4anBJcVZNQXk1Qm5kSVY5a3ZJeXJ2QkdzQ25ubTJka0E?oc=5",
-   "source": "PR TIMES",
-   "date": "2026-12-10T16:18:55+09:00",
-   "category": "プレスリリース"
   },
   {
    "title": "「ボーナス後に辞めるのは悪いこと？」12月のスタートアップ転職、内定承諾者に占める20代の割合は他の月の約1.5倍 ― スタクラ調べ",
@@ -107,18 +107,18 @@
    "category": "制度・行政"
   },
   {
-   "title": "アクシス、JTのキャリア形成支援に伴走",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxeGEwWWtRWVJodzlyTl94VFYzbEs4RkNzZXBrY3lmWEJQbHNQcTJQNDFsNTc0SXA4azVhX3Y3N094VmNZSG9zRzhxWGM5dWltSlJEM0p3MzJNNHh4S256Tnd2ckNIeTVlM3c?oc=5",
-   "source": "PR TIMES",
-   "date": "2026-12-10T10:10:01+09:00",
-   "category": "プレスリリース"
-  },
-  {
    "title": "渋谷セールス新年会、2027年1月5日に開催",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BZVJzMm5tNzlKdDhscFBZM2tUN2tTUllORjV2Yjd4ZXl0dGJZRnVqaWwwMHRpRnpIcWtnWE1OdGZGdnNGblpZ?oc=5",
    "source": "Dellows News",
    "date": "2026-12-10T10:10:01+09:00",
    "category": "大手各社"
+  },
+  {
+   "title": "アクシス、JTのキャリア形成支援に伴走",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxeGEwWWtRWVJodzlyTl94VFYzbEs4RkNzZXBrY3lmWEJQbHNQcTJQNDFsNTc0SXA4azVhX3Y3N094VmNZSG9zRzhxWGM5dWltSlJEM0p3MzJNNHh4S256Tnd2ckNIeTVlM3c?oc=5",
+   "source": "PR TIMES",
+   "date": "2026-12-10T10:10:01+09:00",
+   "category": "プレスリリース"
   },
   {
    "title": "【1月5日(火)19:00～渋谷】2027年の営業活動を加速！仕事始めに営業パーソンが集う「渋谷セールス新年会」を開催、横のつながりと新たなビジネスチャンスを創出！！｜Infoseekニュース",
@@ -305,6 +305,13 @@
   {
    "title": "【画像】AI関連求人が3年で4.4倍、年収1000万円以上は7.9倍に増加 - ビズリーチ調査 1/2",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQ1dkSGJqQlRTMGZ1cHJ3QlVNN1V1R0VZcEhQYU9SMG44UE94WF9ON2trUkRTTGgxaTZSMTY5N09oXzIycFNWLWpVa2ZxTG1kdTB2WHZyczczdDAybmxlOXc3Ny1nYlZsTHNkUmx0UzN0M1V1QTk1ZlhXcUI?oc=5",
+   "source": "ライブドアニュース",
+   "date": "2026-12-09T17:20:00+09:00",
+   "category": "大手各社"
+  },
+  {
+   "title": "【画像】AI関連求人が3年で4.4倍、年収1000万円以上は7.9倍に増加 - ビズリーチ調査 2/2",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ESlAxVVVmU1UzZzZrdERXeDZld1pZdTFBZTJpM3NrLWZ4YWFkSkdTYmtKRGFDZU1wWU04U1dONW91eGFHUkg5bElXR2RRVFBydmx4Ym1PX3doTi1pOU1QWFEzZkVTUE9OaUZteXRibzBoYkgyb1FDd3RDOGI?oc=5",
    "source": "ライブドアニュース",
    "date": "2026-12-09T17:20:00+09:00",
    "category": "大手各社"
@@ -618,15 +625,15 @@
    "category": "サービス動向"
   },
   {
-   "title": "岡山県の１０月の有効求人倍率は１．３４倍で２カ月連続の上昇 サービス業で２３．８％の増加【岡山】",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xcGNyTzQwb25pMW5yVjJ1V0cyOGhfamFpX3Jxd2xQM3picnE3YUo3QVpsZ0RrTW1HTXFoYWYxWDdkN2hXaVBjcURkc21UQQ?oc=5",
+   "title": "香川県１０月の有効求人倍率は１．４２倍 前月をわずかに下回るも全国では８番目に高い水準【香川】",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xYTFvTk1mcVZnaGZXcjh4UVFaN2Q4LTFpN21tcjBUQkdRbTlnOFhlczlZRjk3YnJFYXZPTXFvdnZDUkZTOFhqZXA1R2p0QQ?oc=5",
    "source": "FNNプライムオンライン",
    "date": "2026-12-08T11:45:00+09:00",
    "category": "市場データ"
   },
   {
-   "title": "香川県１０月の有効求人倍率は１．４２倍 前月をわずかに下回るも全国では８番目に高い水準【香川】",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xYTFvTk1mcVZnaGZXcjh4UVFaN2Q4LTFpN21tcjBUQkdRbTlnOFhlczlZRjk3YnJFYXZPTXFvdnZDUkZTOFhqZXA1R2p0QQ?oc=5",
+   "title": "岡山県の１０月の有効求人倍率は１．３４倍で２カ月連続の上昇 サービス業で２３．８％の増加【岡山】",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xcGNyTzQwb25pMW5yVjJ1V0cyOGhfamFpX3Jxd2xQM3picnE3YUo3QVpsZ0RrTW1HTXFoYWYxWDdkN2hXaVBjcURkc21UQQ?oc=5",
    "source": "FNNプライムオンライン",
    "date": "2026-12-08T11:45:00+09:00",
    "category": "市場データ"
@@ -3492,13 +3499,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80ci0wUTVHTzIxQ25UNER6TU5mUnFpZl9XemJkT04zbWgtdHFyU2o3WlNPVms2bDFuWEU3Zm1YMzFWUDFGYVVLYUg2b1hmRXVCTU9BRA?oc=5",
    "source": "ニコニコニュース",
    "date": "2026-11-26T22:45:32+09:00",
-   "category": "業界全体"
-  },
-  {
-   "title": "株式会社YORISOI、年末年始の求職者集客と面談着座を独自分析。休暇中の転職意向と予約後の離脱に着目",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yZ2J5Wk9hSHR1dWVIeS1DUGh6cnFCcWp3ZzR6X3pUVGFuLTNoVi1DVEZPdUZSYkVWb3pVa0hsMFZzX2tsRkFWUFZzUHE3U0duOTU1ZkdXMzFqZ1Q1Sk5zdmEwSTNGLWVvVlpDNHk1ZDNBUQ?oc=5",
-   "source": "Infoseek",
-   "date": "2026-11-26T22:40:02+09:00",
    "category": "業界全体"
   }
  ]
