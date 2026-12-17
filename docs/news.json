@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:52:51+09:00",
+ "updated": "2026-12-18T07:25:01+09:00",
  "items": [
   {
    "title": "就職先を知らないまま選んでいませんか？全国の仕事・暮らし・人と出会う『選択肢∞ ニッポンまるごとキャリアRPG』開催",
@@ -63,6 +63,13 @@
    "source": "Dellows News",
    "date": "2026-12-17T14:29:30+09:00",
    "category": "市場データ"
+  },
+  {
+   "title": "LO活、地方の仕事や暮らしを体験するオンラインイベントを1月16日開催",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4eDh5NWJWbHJkTzRhS1RlSDQwcDVVd1ZOeTczOU1fYTN6VXFveVVsSFlYd3VNSFZXaWlRS1hsU2t1bW54VEdR?oc=5",
+   "source": "Dellows News",
+   "date": "2026-12-17T14:00:02+09:00",
+   "category": "制度・行政"
   },
   {
    "title": "リメディ、投資銀行・FAS出身のヘッドハンターが実務と選考、転職事情を語るYouTube「金融転職のリメディ」を開設",
@@ -174,7 +181,7 @@
    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBYejRPOHhoZ25CMU56ZmNOMXIyWWZTWWs5T21jRXdpY1l3TEtzTm1EdU1UQU5GZTFrSFFwbVFXUldqblU?oc=5",
    "source": "HRog",
    "date": "2026-12-17T08:00:00+09:00",
-   "category": "大手各社"
+   "category": "市場データ"
   },
   {
    "title": "スーパー・生鮮業界特化の求人サイト「オイシルキャリア」を全面リニューアル。鮮魚・精肉・青果・惣菜など1万件超の求人を",
@@ -395,10 +402,10 @@
   },
   {
    "title": "株式会社YORISOI、AI時代の人材需給を独自分析。2026年の業種・職種別動向と2027年度の見通しを公開",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUcWpWb0xuVy1QTTJPTzVlUjdZbDl0eFloRGpad1kydTdwTjhsMFY4eUEtSjRVb1BMNXVTelJwcWRfQ1JoUU5ZN3VtOUtwczd1WThzbmh6TWR4cERkWVE5TDUtRE9POFpY?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDemdUd2l5ZHN3YzZCdVMyQWJraE5NdWpqNm05ODNBZE5NSzRxNFBPcEtTM1psUkg4bXc4Ui1oelF0d0Z5YmotcUlIZ25abEdEZ1dLRQ?oc=5",
    "source": "ニコニコニュース",
    "date": "2026-12-16T06:15:24+09:00",
-   "category": "業界全体"
+   "category": "制度・行政"
   },
   {
    "title": "株式会社YORISOI、「人材派遣カオスマップ2026」を公開。人口減少下の派遣動向を独自分析",
@@ -506,13 +513,6 @@
    "category": "業界全体"
   },
   {
-   "title": "株式会社YORISOI、現場職の人材不足を職種別に分析。建設・物流・介護で異なる求職者集客の課題を公開",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9id2U1ZmpBN0JzV2EzRVoxUXltdG8tSGFPbTZKdTdiMGFxVzdvTU1XanNTTnpnZk10XzNqNkYyS1QxY2xDNFZZeGJ1bmlIWUdoY2lRRGlhRUQ2a1M4RXZlV1RaVHNfMVNCLUE?oc=5",
-   "source": "PR TIMES",
-   "date": "2026-12-15T18:50:01+09:00",
-   "category": "業界全体"
-  },
-  {
    "title": "建設・物流・介護の求人、職業別求職者との構成比に差",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE01d0ZIOUs5MzBoVzQydXQyd0lfT1FNSjBNSXpLSnFkVjlzeFFNVzAwNExNaFg4RWMxY3F2QjlaZV9PTFZKS053?oc=5",
    "source": "Dellows News",
@@ -534,6 +534,13 @@
    "category": "市場データ"
   },
   {
+   "title": "株式会社YORISOI、現場職の人材不足を職種別に分析。建設・物流・介護で異なる求職者集客の課題を公開",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9id2U1ZmpBN0JzV2EzRVoxUXltdG8tSGFPbTZKdTdiMGFxVzdvTU1XanNTTnpnZk10XzNqNkYyS1QxY2xDNFZZeGJ1bmlIWUdoY2lRRGlhRUQ2a1M4RXZlV1RaVHNfMVNCLUE?oc=5",
+   "source": "PR TIMES",
+   "date": "2026-12-15T18:50:01+09:00",
+   "category": "プレスリリース"
+  },
+  {
    "title": "株式会社YORISOI、「人材紹介会社向け 求職者集客サービス カオスマップ2026」12月更新版を公開。送客・スカウト・広告運用代行・RPOをタイプ別に独自分類",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXOWtramFvNVRVRmprV0JxSHFCWV9yRVJXNGthSVZ3SV9PY0hxa2llSExhNXo2cTFvLTZsbFViVXkwakZjWDZYNllHLUVkc3pyOWFibEJCbGRhNmNoYWZkQUlJYVJpaUpKQU9lbFNOajl4QQ?oc=5",
    "source": "Infoseek",
@@ -548,18 +555,18 @@
    "category": "市場データ"
   },
   {
-   "title": "株式会社YORISOI、2027年1月のキャリアアドバイザー5名増員に向け、約2カ月での戦力化を目指す育成体制を整備",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Pckh1VDg2LWt0SXpMNTQtX3ZGWDZWS2dvRFZiRndwNVZwYUxhRHc2TE1mZEM1UC1MUGhIZFp2ZFZjbTVNeTVhS280UENEZG1HVzVLLXJlZHBDdVVxelB1MzRPT2ZreWtuU3c?oc=5",
-   "source": "PR TIMES",
-   "date": "2026-12-15T18:30:02+09:00",
-   "category": "業界全体"
-  },
-  {
    "title": "株式会社YORISOI、エッセンシャルワーカーの転職・採用動向を独自分析。待遇に加え「職場の実態」と「働き続けられる条件」が採用の鍵に",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YN1A3XzNGU2JVd2hPMHhYbi11NjlSMExKZmlUVldXaDAtcXJGQ3puQWc0SG9VV2JkQWd1TEp1QWJ3VFdyQTVfLXRPU2dMZ3Vab00yaEpnakN2czN2bUtZTGlQMFZZUl9QN0E?oc=5",
    "source": "PR TIMES",
    "date": "2026-12-15T18:30:02+09:00",
    "category": "制度・行政"
+  },
+  {
+   "title": "株式会社YORISOI、2027年1月のキャリアアドバイザー5名増員に向け、約2カ月での戦力化を目指す育成体制を整備",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Pckh1VDg2LWt0SXpMNTQtX3ZGWDZWS2dvRFZiRndwNVZwYUxhRHc2TE1mZEM1UC1MUGhIZFp2ZFZjbTVNeTVhS280UENEZG1HVzVLLXJlZHBDdVVxelB1MzRPT2ZreWtuU3c?oc=5",
+   "source": "PR TIMES",
+   "date": "2026-12-15T18:30:02+09:00",
+   "category": "プレスリリース"
   },
   {
    "title": "エッセンシャルワーカーの採用課題、職種別の公開資料を分析",
@@ -1581,7 +1588,7 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lX2N4N0xxVnZUVWJfUHFDbnBraWpMelFJSVJrb282b084VjR3bTJuWXcxMTE2eE5wYThRa0k3Z0cwbnhwSUlGaFdPSmI2SHhHemhRYnRPVFZDX1pLWTYwSmozd3pvUk9kR0E?oc=5",
    "source": "PR TIMES",
    "date": "2026-12-11T14:00:01+09:00",
-   "category": "業界全体"
+   "category": "プレスリリース"
   },
   {
    "title": "転職でWebテストを受けた社会人の6割が「落ちた」経験あり。公務員志望の36%は「時間が足りない」",
@@ -3493,13 +3500,6 @@
    "source": "日本経済新聞",
    "date": "2026-12-04T10:09:10+09:00",
    "category": "大手各社"
-  },
-  {
-   "title": "特許事務所への転職におすすめのサイト・エージェントを比較",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tOEZDUEVOX3kxRXVfd3Y4RXpVQVR1SUtSNGUxemR5RTdCVEhGUDh2VjVTQzUxeF9Gd0s2a2RXakcxU2FWRXNlcEZTdko?oc=5",
-   "source": "KaikeiZine",
-   "date": "2026-12-04T10:08:37+09:00",
-   "category": "業界全体"
   }
  ]
 }
