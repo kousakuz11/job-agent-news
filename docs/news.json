@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:26:18+09:00",
+ "updated": "2026-12-22T23:26:37+09:00",
  "items": [
   {
    "title": "建設人材を「派遣」ではなく「正社員」へ。セコカン、人材紹介エージェントとの提携を開始",
@@ -35,6 +35,13 @@
    "source": "介護ニュースJoint",
    "date": "2026-12-22T17:35:24+09:00",
    "category": "制度・行政"
+  },
+  {
+   "title": "生成AIが挙げる新卒就活エージェント、1位はdoda新卒エージェント（出現率69.8％）【2026年12月調査】",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42bHljWDRCTkhkd2VXTnVaWVV2cG8yS0JDelpTb3V2dThOR3lTMU5nVjlSWTkxRTNLTlNJeVNSQnBIeFotZ1p2RnBRYkVEX0VjVEtMcXFQREVBd2h6M1Z1RHc2bTFIaVBiWHlwWUN3WVZhU2pacU1SRQ?oc=5",
+   "source": "ニコニコニュース",
+   "date": "2026-12-22T16:30:16+09:00",
+   "category": "業界全体"
   },
   {
    "title": "阿波銀、外国人材の採用後押し 森興産と業務提携",
@@ -100,18 +107,18 @@
    "category": "業界全体"
   },
   {
+   "title": "インキュデータ、社員が友人・知人を紹介する「リファラル採用」を実施中",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5N1ZLM3RsOHdVQmxycmFvR1lETk5wSzg2QkdiSVVmX0hRLWxMaEdQMm5zNlBZNE5XNFZiZHRPaTJEWnVGb1hoN2lIbXVPdmtVbHgwaHVtU0Etc1hfNzBfUk5LOGo0Z29GcFo4?oc=5",
+   "source": "PR TIMES",
+   "date": "2026-12-22T10:30:02+09:00",
+   "category": "サービス動向"
+  },
+  {
    "title": "インキュデータ、全職種でリファラル採用を実施",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWbUptR0dNaWxPRmxSMWZxLUpueVNXaUV5OGhOZmEtckcwcnlFaGdtYmJKQWt1N0dNQWFISnNKdXF6OTZrY1JV?oc=5",
    "source": "Dellows News",
    "date": "2026-12-22T10:30:02+09:00",
    "category": "サービス動向"
-  },
-  {
-   "title": "生成AIが挙げる新卒就活エージェント、1位はdoda新卒エージェント（出現率69.8％）【2026年12月調査】",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yQ3R3eU9pM1lVbUQxTTVaMEFJYTdkdjUtWjF4MzdUVndLdnVvaEhtbWVqT2dYMFdfeU4tZ2Z6aF8yU1IxaXlMZnFYa0VyZEdrLU92Sm82Vjh4SEhYQ2M3Mk9IZV9sMXBDNXRJ?oc=5",
-   "source": "PR TIMES",
-   "date": "2026-12-22T10:30:02+09:00",
-   "category": "業界全体"
   },
   {
    "title": "微分・積分・思う存分：第14回ビズリーチ創業メンバーの佐藤氏、時計修理工房を開設、ヴィンテージ時計の価値を次世代につなぐ",
@@ -681,18 +688,18 @@
    "category": "業界全体"
   },
   {
-   "title": "株式会社Gate One、採用支援の累計取引企業数が50社超に",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93aHdDNlZBNHVDSExfQktuSlllaHRCYXJyNTJGMmMzbkNFUEdBa1Y2ekl1MjdOenpCZmg0VXlEU1o4Mm5IS3E0?oc=5",
-   "source": "Dellows News",
-   "date": "2026-12-18T11:00:03+09:00",
-   "category": "市場データ"
-  },
-  {
    "title": "dodaが人事責任者向けセミナー開催、出社と自律を考える",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1HV2Q0enNkcU5DVmZ4M3pkd0RwTDRsbm9vMnlrZHd2Yi1yd2k5a29MMWs4aGZWVl9GbUVzSFhRRTRfdXZUTTlj?oc=5",
    "source": "Dellows News",
    "date": "2026-12-18T11:00:03+09:00",
    "category": "大手各社"
+  },
+  {
+   "title": "株式会社Gate One、採用支援の累計取引企業数が50社超に",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93aHdDNlZBNHVDSExfQktuSlllaHRCYXJyNTJGMmMzbkNFUEdBa1Y2ekl1MjdOenpCZmg0VXlEU1o4Mm5IS3E0?oc=5",
+   "source": "Dellows News",
+   "date": "2026-12-18T11:00:03+09:00",
+   "category": "市場データ"
   },
   {
    "title": "HRMOS給与、給与計算の「属人化」解消へ。勤怠連携から給与の計算・確定までを自動化する「給与タスクオートメーション機能」の提供を開始",
@@ -965,7 +972,7 @@
    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBYejRPOHhoZ25CMU56ZmNOMXIyWWZTWWs5T21jRXdpY1l3TEtzTm1EdU1UQU5GZTFrSFFwbVFXUldqblU?oc=5",
    "source": "HRog",
    "date": "2026-12-17T08:00:00+09:00",
-   "category": "市場データ"
+   "category": "大手各社"
   },
   {
    "title": "スーパー・生鮮業界特化の求人サイト「オイシルキャリア」を全面リニューアル。鮮魚・精肉・青果・惣菜など1万件超の求人を",
@@ -1084,7 +1091,7 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFWDZiQnBWYUd0TDdmdlRtQ0FDanVnSmtNb2VwZWZKdzVfLWpXa1NKeHIxODh3ZTFFWVBfRGwyblZrM09GM0tkY09qclpKSS0tMnc?oc=5",
    "source": "MoreJob株式会社",
    "date": "2026-12-16T15:02:19+09:00",
-   "category": "サービス動向"
+   "category": "大手各社"
   },
   {
    "title": "『転職賃金相場2026』 リリースのお知らせ",
@@ -3493,13 +3500,6 @@
    "source": "Dellows News",
    "date": "2026-12-08T10:57:42+09:00",
    "category": "制度・行政"
-  },
-  {
-   "title": "建設・採掘の有効求人倍率、全47都道府県で仕事全体の2.6倍以上",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBhcXF5Z2RKSWh3VGpqX0lWbzlEQmE5V3RnbC14NWo0bjZSS1djLUNpY1EwZkU1RTBzclU5T0hPYkZMS2dPUE40?oc=5",
-   "source": "Dellows News",
-   "date": "2026-12-08T10:10:02+09:00",
-   "category": "市場データ"
   }
  ]
 }
