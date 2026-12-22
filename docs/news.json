@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:26:59+09:00",
+ "updated": "2026-12-22T09:09:09+09:00",
  "items": [
   {
    "title": "建設人材を「派遣」ではなく「正社員」へ。セコカン、人材紹介エージェントとの提携を開始",
@@ -266,6 +266,13 @@
    "source": "JinaCoin",
    "date": "2026-12-19T14:04:00+09:00",
    "category": "制度・行政"
+  },
+  {
+   "title": "ホワイトカラーから現場職への転職、調査と求人統計を比較分析",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1wcmIyd0taczlvdHp0MGNvM1VVX1VlNlc3S09aUDZObUUxc1hxRnF1Zm9HZEF5MHliUU5hVlY3LUJKSEpkZFQw?oc=5",
+   "source": "Dellows News",
+   "date": "2026-12-19T13:18:17+09:00",
+   "category": "市場データ"
   },
   {
    "title": "sonar ATSとHRMOSの従業員データベースが自動連携",
@@ -1192,13 +1199,6 @@
    "category": "市場データ"
   },
   {
-   "title": "ホワイトカラーから現場職への転職、調査と求人統計を比較分析",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1wcmIyd0taczlvdHp0MGNvM1VVX1VlNlc3S09aUDZObUUxc1hxRnF1Zm9HZEF5MHliUU5hVlY3LUJKSEpkZFQw?oc=5",
-   "source": "Dellows News",
-   "date": "2026-12-15T18:50:01+09:00",
-   "category": "市場データ"
-  },
-  {
    "title": "株式会社YORISOI、「人材紹介会社向け 求職者集客サービス カオスマップ2026」12月更新版を公開。送客・スカウト・広告運用代行・RPOをタイプ別に独自分類",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXOWtramFvNVRVRmprV0JxSHFCWV9yRVJXNGthSVZ3SV9PY0hxa2llSExhNXo2cTFvLTZsbFViVXkwakZjWDZYNllHLUVkc3pyOWFibEJCbGRhNmNoYWZkQUlJYVJpaUpKQU9lbFNOajl4QQ?oc=5",
    "source": "Infoseek",
@@ -1224,7 +1224,7 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YN1A3XzNGU2JVd2hPMHhYbi11NjlSMExKZmlUVldXaDAtcXJGQ3puQWc0SG9VV2JkQWd1TEp1QWJ3VFdyQTVfLXRPU2dMZ3Vab00yaEpnakN2czN2bUtZTGlQMFZZUl9QN0E?oc=5",
    "source": "PR TIMES",
    "date": "2026-12-15T18:30:02+09:00",
-   "category": "制度・行政"
+   "category": "市場データ"
   },
   {
    "title": "エッセンシャルワーカーの採用課題、職種別の公開資料を分析",
@@ -2522,16 +2522,16 @@
    "category": "プレスリリース"
   },
   {
-   "title": "「言葉や文化の壁で定着しない…」を組織の力で解決。設立6周年を迎えたグローバークスが、常時10言語以上対応の多国籍社員による入社後伴走体制を強化",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PSGI5NGRubXczUEh4V29MeVhoZlppN20zRUJMaUtCME9Oc0toaGZfaU1yYUFXck1EaExNOHlfYnZOZ3h1bnlDMTJ1VzhteEU?oc=5",
-   "source": "Newscast.jp",
+   "title": "「隠れ補助金」の税優遇、適用額上位10社の社名公表へ 政府・与党 [予算・税制]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVOEtvX1MtcExILVg2R3lOV3pWOXVVVENXRW9FNmxjS0lvVzlUdFA4czEwWE9vQ2hseXhQSGRLVC1ueHNjMlRCNnJhVEdvYnhKTkFNVzBTUjNjN0d5T1lTVUxNZlIxZE0?oc=5",
+   "source": "朝日新聞",
    "date": "2026-12-10T17:00:00+09:00",
    "category": "制度・行政"
   },
   {
-   "title": "「隠れ補助金」の税優遇、適用額上位10社の社名公表へ 政府・与党 [予算・税制]",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVOEtvX1MtcExILVg2R3lOV3pWOXVVVENXRW9FNmxjS0lvVzlUdFA4czEwWE9vQ2hseXhQSGRLVC1ueHNjMlRCNnJhVEdvYnhKTkFNVzBTUjNjN0d5T1lTVUxNZlIxZE0?oc=5",
-   "source": "朝日新聞",
+   "title": "「言葉や文化の壁で定着しない…」を組織の力で解決。設立6周年を迎えたグローバークスが、常時10言語以上対応の多国籍社員による入社後伴走体制を強化",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PSGI5NGRubXczUEh4V29MeVhoZlppN20zRUJMaUtCME9Oc0toaGZfaU1yYUFXck1EaExNOHlfYnZOZ3h1bnlDMTJ1VzhteEU?oc=5",
+   "source": "Newscast.jp",
    "date": "2026-12-10T17:00:00+09:00",
    "category": "制度・行政"
   },
@@ -3110,13 +3110,6 @@
    "category": "制度・行政"
   },
   {
-   "title": "エン転職の評判・口コミでわかった使うべき人！「やばい」って本当？",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhZ2l6UlN5RnJyRUFFbFNFZ0t3Qm00d3lKV1NNRlpJZlYydnlsWEhrU3U1SThNMEplMWdEME5CYk9SMGNXLTdvZlllWE1XaGVOWWc?oc=5",
-   "source": "MoreJob株式会社",
-   "date": "2026-12-08T17:00:00+09:00",
-   "category": "制度・行政"
-  },
-  {
    "title": "KASTカードとは？使い方・手数料・日本での作り方とデメリット",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLRlcweEJ0SUc4RDQybFYybVJPM19ESGpVSzFJdjVpbWRSUW5OTjhZLUxHNm5SNEloQ0V3YWhiYXBWdw?oc=5",
    "source": "JinaCoin",
@@ -3127,6 +3120,13 @@
    "title": "海外仮想通貨取引所の口座開設ボーナス・入金ボーナス【2026年12月】最新キャンペーン",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UbjdkMDFjQi1jeDhYZU9CdkJVTjZqVnAxUzFoenNTSmNIWDI3Z25PQzU4b283QmpSMlVteFBtb1RZcHRaeDE4TFZublljNlJaRkE?oc=5",
    "source": "JinaCoin",
+   "date": "2026-12-08T17:00:00+09:00",
+   "category": "制度・行政"
+  },
+  {
+   "title": "エン転職の評判・口コミでわかった使うべき人！「やばい」って本当？",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhZ2l6UlN5RnJyRUFFbFNFZ0t3Qm00d3lKV1NNRlpJZlYydnlsWEhrU3U1SThNMEplMWdEME5CYk9SMGNXLTdvZlllWE1XaGVOWWc?oc=5",
+   "source": "MoreJob株式会社",
    "date": "2026-12-08T17:00:00+09:00",
    "category": "制度・行政"
   },
