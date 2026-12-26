@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:22:25+09:00",
+ "updated": "2026-12-26T21:07:30+09:00",
  "items": [
   {
    "title": "WeeAreが月額制の採用支援を開始、求人ページ制作や広告運用を担う",
@@ -416,8 +416,8 @@
   },
   {
    "title": "スカウト型（逆求人）就活サービス「iroots（アイルーツ）」、2027年1月より企業からのスカウト送付開始予定。",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PS1ZsLWZFRG1iRkVtQ28xQ2VsWUdVUFhvS0hLN1ZrY1F3R0U4cXNuTnlGbFpkZ3JOM01OMkVISFR5dGsyMlFUSjBDV3VNYWY4Q1A5eWhNaUdwU090bFhaOUFR?oc=5",
-   "source": "ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zUUxBOV9Da1F0WkEyYnlJWGRBdDc3S2tELUszU2h2Zm1sLWxKSVJRRGRQVUl1UndtQl9WNkRBMTMyVlA0T2pzX0x6QW80LUxPTjZsVGxaWlRqc1VjUFBpS3VxaVVsS1BYZDhPdFAxMnZxUUh5WGtrVHBKVQ?oc=5",
+   "source": "産経ニュース",
    "date": "2026-12-24T15:34:59+09:00",
    "category": "サービス動向"
   },
@@ -503,7 +503,7 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sUXZnRU4zZFgwNEFvLUxMWFpBajZXMHdNYVlpZWhENEtCaU5qaW01UmdRcVFQU0JxbG5nY0syUlZGVFBBYlVV?oc=5",
    "source": "Dellows News",
    "date": "2026-12-24T11:00:02+09:00",
-   "category": "業界全体"
+   "category": "大手各社"
   },
   {
    "title": "株式会社AGENT SUCCESS 代表・野村真央、人材業界向けのAI活用を推進する「人材業界AI実践ラボ」発足、理事に就任",
@@ -609,6 +609,13 @@
    "source": "ニコニコニュース",
    "date": "2026-12-23T18:21:31+09:00",
    "category": "サービス動向"
+  },
+  {
+   "title": "1300人に聞いた「母の日・父の日プレゼント」調査ー『エンバイト』ユーザーアンケートー | エン株式会社のプレスリリース",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zQWFwbGZxUUNmYjhuWHVMTVJUelhmTmJnSjk5RjFpTzdYYmdfR2V2TURJRVQ5b1dzaHVKZmxHUzhlN1VUNkJDYjQ1YUtzOEtKOWVDZGlsTlRwUHpqbnpMYm5Td1BPRWFWSXdn?oc=5",
+   "source": "PR TIMES",
+   "date": "2026-12-23T17:00:00+09:00",
+   "category": "大手各社"
   },
   {
    "title": "厚生労働省・パソナ、キャリア支援事業で個人情報漏洩の恐れ 285名分のジョブ・カードの保存先URLとパスワードが閲覧された可能性|セキュリティニュースのセキュリティ対策Lab",
@@ -1199,18 +1206,18 @@
    "category": "大手各社"
   },
   {
-   "title": "ITサポート人材専門のエージェントサービス『クロスアシスタント』をリリース",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqX0xQVXhRZGV1Ykpna2F1LTVqTDgxWHNpb3ltVUJjUzlRT0p3WVJpeTZuODJkRlVRZ3I2RkpNMi1YaW5xMTFwNU05YXA0YmUzbG85cW9MVGNSSExvT0tSWnZrMUgtUGcyVHRJ?oc=5",
-   "source": "PR TIMES",
-   "date": "2026-12-21T10:00:02+09:00",
-   "category": "業界全体"
-  },
-  {
    "title": "パーソルキャリア、第21回日本ファシリティマネジメント大賞（JFMA賞）で「奨励賞」を受賞",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1md3BGWV9wWDRpXzFJZnYwbk5qR0xwUURSdGcwR1B5STZ2SmU0dk5KSHYxOTY0NHdfVkdYME9vbVlxZHAzbFJrUjJUNmFWbks4dWM2alVpN29VNmVkR0VFZkZZbEVxWEY1dkw0?oc=5",
    "source": "PR TIMES",
    "date": "2026-12-21T10:00:02+09:00",
    "category": "大手各社"
+  },
+  {
+   "title": "ITサポート人材専門のエージェントサービス『クロスアシスタント』をリリース",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqX0xQVXhRZGV1Ykpna2F1LTVqTDgxWHNpb3ltVUJjUzlRT0p3WVJpeTZuODJkRlVRZ3I2RkpNMi1YaW5xMTFwNU05YXA0YmUzbG85cW9MVGNSSExvT0tSWnZrMUgtUGcyVHRJ?oc=5",
+   "source": "PR TIMES",
+   "date": "2026-12-21T10:00:02+09:00",
+   "category": "業界全体"
   },
   {
    "title": "実用書『はじめての転職 働きながら無理なく進める「準備から入社」までの全手順』を発売。Kindle版を12月21日から5日間無料で配信",
@@ -3492,13 +3499,6 @@
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GSGdST3VkclJOd2NLdHUtcVdzQVZyVXlEWjRuRlh2YXJ2cnVJVVhjcGJvNV9Ha19NaExjWC1jTVVXZDlTY2xzQQ?oc=5",
    "source": "MoreJob株式会社",
    "date": "2026-12-11T14:54:20+09:00",
-   "category": "大手各社"
-  },
-  {
-   "title": "【2026年最新】おすすめ転職サイトランキング！年代・男女別でも徹底比較",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5yMlBRN0dpR1VoYktjRjlYTElyQkNuSzl1MEZEYlNaNE53WnNpTERTWnpQMllHMUt6RXVaa21qRnlwZ2dRa2pkcVlvSjRVYURvSzVzSk9obw?oc=5",
-   "source": "MoreJob株式会社",
-   "date": "2026-12-11T14:51:23+09:00",
    "category": "大手各社"
   }
  ]
